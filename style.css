@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1f2937, #111827);
+     min-height: 100vh;
+    background-image: url("imagenes/fondoo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.container{
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 20px;
+    width: 340px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.expresion{
+    color: #94a3b8;
+    text-align: right;
+    min-height: 25px;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.display input{
+    width: 100%;
+    height: 70px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    background-color: #0f172a;
+    color: white;
+    text-align: right;
+    font-size: 32px;
+    padding: 0 15px;
+    margin-bottom: 20px;
+}
+
+.botones{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button{
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.numero{
+    background-color: #334155;
+    color: white;
+}
+
+.numero:hover{
+    background-color: #475569;
+    transform: scale(1.05);
+}
+
+.operador{
+    background-color: #f59e0b;
+    color: white;
+}
+
+.operador:hover{
+    background-color: #d97706;
+    transform: scale(1.05);
+}
+
+.igual{
+    background-color: #22c55e;
+    color: white;
+    grid-column: span 2;
+}
+
+.igual:hover{
+    background-color: #16a34a;
+    transform: scale(1.05);
+}
